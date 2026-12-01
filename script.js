@@ -130,7 +130,7 @@ const portfolioData = {
     {
       id: "erp-scm-restoran",
       title: "ERP_SCM-Restoran — Supply Chain Management",
-      client: "Proyek akademik", category: "SYSTEM ANALYSIS & WEB DEVELOPMENT",
+      client: "Proyek akademik", category: "WEB DEVELOPMENT",
       description: "Perancangan sistem ERP berbasis Supply Chain Management untuk mendukung pengelolaan rantai pasokan bahan baku restoran dari pengadaan hingga distribusi ke cabang.",
       contribution: "Analisis kebutuhan dan perancangan sistem.",
       technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
@@ -237,7 +237,9 @@ const portfolioData = {
   ],
 
   // CERTIFICATES & ACHIEVEMENTS: image boleh dikosongkan sampai gambar asli tersedia.
+  
   certificates: [
+    // 2026
     {
       id: "wisudawan-terbaik",
       title: "Wisudawan Terbaik Program Studi Informatika",
@@ -246,51 +248,6 @@ const portfolioData = {
       type: "ACHIEVEMENT",
       image: "assets/images/certificates/WisudawanTerbaik.jpg",
       url: "assets/images/certificates/WisudawanTerbaik.jpg"
-    },
-    {
-      id: "seeo-manager-hr",
-      title: "Manager Human Resource SEEO",
-      issuer: "SEEO",
-      year: "2024",
-      type: "ORGANIZATION",
-      image: "assets/images/certificates/Manager HR.jpg",
-      url: ""
-    },
-    {
-      id: "seeo-entclass",
-      title: "Entrepreneur Class SEEO",
-      issuer: "SEEO",
-      year: "2024",
-      type: "ORGANIZATION",
-      image: "assets/images/certificates/Entrepreneur Class.png",
-      url: ""
-    },
-    {
-      id: "seeo-staff-hr",
-      title: "Staff Human Resource SEEO",
-      issuer: "SEEO",
-      year: "2023",
-      type: "ORGANIZATION",
-      image: "assets/images/certificates/Staff HR.jpg",
-      url: ""
-    },
-    {
-      id: "hmif-documentation",
-      title: "Divisi Kreasi & Usaha HMIF",
-      issuer: "HMIF",
-      year: "2023",
-      type: "ORGANIZATION",
-      image: "assets/images/certificates/HMIF.jpg",
-      url: ""
-    },
-    {
-      id: "seeo-peserta-ukmk",
-      title: "Peserta UKMK Internship",
-      issuer: "SEEO",
-      year: "2022",
-      type: "ORGANIZATION",
-      image: "assets/images/certificates/Peserta UKMK.jpg",
-      url: ""
     },
     {
       id: "qa-fundamental-myskill",
@@ -310,7 +267,6 @@ const portfolioData = {
       image: "assets/images/certificates/QA-Technique.jpg",
       url: ""
     },
-    
     {
       id: "coding-camp-revou",
       title: "Coding Camp Software Engineer",
@@ -338,7 +294,6 @@ const portfolioData = {
       image: "assets/images/certificates/FullStack-Harisenin.png",
       url: "https://drive.google.com/file/d/1xTy9cmtW73hn1_mbpDZoE0fpNQX1zs4C/view?usp=drive_link"
     },
-
     {
       id: "data-analytics-revou",
       title: "Data Analytics",
@@ -348,6 +303,8 @@ const portfolioData = {
       image: "assets/images/certificates/DataAnalytics _ RevoU.jpg",
       url: "https://drive.google.com/file/d/1-PFJLx5XgDHFhoyXE8tUb8PqvEUA41pG/view?usp=sharing"
     },
+
+    // 2025
     {
       id: "data-science-sinau",
       title: "Data Science End-to-End dan Integrasi ke Web",
@@ -356,8 +313,60 @@ const portfolioData = {
       type: "CERTIFICATE",
       image: "assets/images/certificates/Data Science End to End dan Integrasi ke Web.jpg",
       url: "https://drive.google.com/file/d/1DE0VBM_MSddjau6xo9hb54pwHyN_GGkh/view?usp=sharing"
+    },
+
+    // 2024
+    {
+      id: "seeo-manager-hr",
+      title: "Manager Human Resource SEEO",
+      issuer: "SEEO",
+      year: "2024",
+      type: "ORGANIZATION",
+      image: "assets/images/certificates/Manager HR.jpg",
+      url: ""
+    },
+    {
+      id: "seeo-entclass",
+      title: "Entrepreneur Class SEEO",
+      issuer: "SEEO",
+      year: "2024",
+      type: "ORGANIZATION",
+      image: "assets/images/certificates/Entrepreneur Class.png",
+      url: ""
+    },
+
+    // 2023
+    {
+      id: "seeo-staff-hr",
+      title: "Staff Human Resource SEEO",
+      issuer: "SEEO",
+      year: "2023",
+      type: "ORGANIZATION",
+      image: "assets/images/certificates/Staff HR.jpg",
+      url: ""
+    },
+    {
+      id: "hmif-documentation",
+      title: "Divisi Kreasi & Usaha HMIF",
+      issuer: "HMIF",
+      year: "2023",
+      type: "ORGANIZATION",
+      image: "assets/images/certificates/HMIF.jpg",
+      url: ""
+    },
+
+    // 2022
+    {
+      id: "seeo-peserta-ukmk",
+      title: "Peserta UKMK Internship",
+      issuer: "SEEO",
+      year: "2022",
+      type: "ORGANIZATION",
+      image: "assets/images/certificates/Peserta UKMK.jpg",
+      url: ""
     }
   ]
+
 };
 
 // Helper: escape data sebelum dimasukkan ke HTML agar teks tidak dianggap markup.
@@ -574,7 +583,7 @@ function renderCertificates() {
     }
     const info = document.createElement("div");
     info.className = "certificate-info";
-    info.innerHTML = `<h3>${escapeHTML(item.title)}</h3><p>${escapeHTML(item.issuer || "")}</p>${item.year ? `<p class="cert-year">${escapeHTML(item.year)}</p>` : ""}${item.url ? `<a class="certificate-link" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">Lihat Sertifikat ↗</a>` : ""}`;
+    info.innerHTML = `<h3>${escapeHTML(item.title)}</h3><p>${escapeHTML(item.issuer || "")}</p>${item.year ? `<p class="cert-year">${escapeHTML(item.year)}</p>` : ""}`;
     card.append(art, info);
     track.appendChild(card);
 
