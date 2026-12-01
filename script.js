@@ -116,8 +116,8 @@ const portfolioData = {
       technologies: ["Laravel", "PHP", "Laravel Blade", "HTML", "CSS", "JavaScript", "SQLite"],
       images: [
         "assets/images/projects/SosmedCare-Admin.png",
-        "assets/images/projects/SosmedCare-Dash.png",
-        "assets/images/projects/SosmedCare-UI.png"
+        "assets/images/projects/SosmedCare-UI.png",
+        "assets/images/projects/SosmedCare-Dash.png"
       ], github: "", demo: "",
       details: [
         "Berkolaborasi dalam pengembangan website sistem pakar menggunakan Laravel dan SQLite.",
@@ -136,8 +136,8 @@ const portfolioData = {
       technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
       images: [
         "assets/images/projects/SCM-Supplyer.png",
-        "assets/images/projects/SCM-Home.png",
-        "assets/images/projects/SCM-UI.png"
+        "assets/images/projects/SCM-UI.png",
+        "assets/images/projects/SCM-Home.png"
       ], github: "", demo: "",
       details: [
         "Merancang proses Procurement, Inventory Management, Distribution Management, Production Management, dan Reporting & Analysis.",
@@ -210,9 +210,9 @@ const portfolioData = {
       contribution: "Quality Assurance (Manual Testing)",
       technologies: ["Postman", "Swagger"],
       images: [
-        "assets/images/projects/PentaCore Dynamics.png",
         "assets/images/projects/EventSpace-AuthQa.png",
-        "assets/images/projects/EventSpace-DraftEventQA.png"
+        "assets/images/projects/EventSpace-DraftEventQA.png",
+        "assets/images/projects/AC1 001.png"
       ], github: "", demo: "",
       details: [
         "Menyusun test scenario dan test case berdasarkan Scope dan Acceptance Criteria (AC) dari Product Manager untuk fitur Authentication dan Event Management.",
