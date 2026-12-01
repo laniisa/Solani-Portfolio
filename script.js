@@ -115,8 +115,8 @@ const portfolioData = {
       contribution: "UI/UX, Frontend & Backend Developer.",
       technologies: ["Laravel", "PHP", "Laravel Blade", "HTML", "CSS", "JavaScript", "SQLite"],
       images: [
-        "assets/images/projects/Analisis.png",
-        "assets/images/projects/Analisis1.png",
+        "assets/images/projects/SosmedCare-Admin.png",
+        "assets/images/projects/SosmedCare-Dash.png",
         "assets/images/projects/SosmedCare-UI.png"
       ], github: "", demo: "",
       details: [
@@ -135,8 +135,8 @@ const portfolioData = {
       contribution: "Analisis kebutuhan dan perancangan sistem.",
       technologies: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
       images: [
-        "assets/images/projects/Analisis.png",
-        "assets/images/projects/Analisis1.png",
+        "assets/images/projects/SCM-Supplyer.png",
+        "assets/images/projects/SCM-Home.png",
         "assets/images/projects/SCM-UI.png"
       ], github: "", demo: "",
       details: [
@@ -153,9 +153,9 @@ const portfolioData = {
       description: "Website profil kafe dan layanan online pelanggan yang dilengkapi informasi kafe, manajemen menu, reservasi, ulasan, kontak, dan dashboard Admin.",
       contribution: "Web Developer.", technologies: ["PHP", "CodeIgniter 3", "MySQL"],
       images: [
-        "assets/images/projects/Analisis.png",
-        "assets/images/projects/Analisis1.png",
-        "assets/images/projects/Analisis.png"
+        "assets/images/projects/DestinyCafe-Admin.png",
+        "assets/images/projects/DestinyCafe-Menu.png",
+        "assets/images/projects/DestinyCafe-Home.png"
       ], github: "", demo: "",
       details: [
         "Mengembangkan halaman profil kafe yang menampilkan informasi, event, galeri, dan ulasan pelanggan.",
@@ -194,7 +194,7 @@ const portfolioData = {
       images: [
         "assets/images/projects/Dokumentasi.jpeg",
         "assets/images/projects/web BPS.jpeg",
-        "assets/images/projects/Analisis.png"
+        "assets/images/projects/BPS-Operator.png"
       ], github: "", demo: "",
       details: [
         "Mengembangkan aplikasi web disposisi surat masuk menggunakan PHP, CodeIgniter 3, dan MySQL.",
@@ -210,9 +210,9 @@ const portfolioData = {
       contribution: "Quality Assurance (Manual Testing)",
       technologies: ["Postman", "Swagger"],
       images: [
-        "assets/images/projects/Dokumentasi.jpeg",
-        "assets/images/projects/web BPS.jpeg",
-        "assets/images/projects/Analisis.png"
+        "assets/images/projects/PentaCore Dynamics.png",
+        "assets/images/projects/EventSpace-AuthQa.png",
+        "assets/images/projects/EventSpace-DraftEventQA.png"
       ], github: "", demo: "",
       details: [
         "Menyusun test scenario dan test case berdasarkan Scope dan Acceptance Criteria (AC) dari Product Manager untuk fitur Authentication dan Event Management.",
@@ -705,7 +705,7 @@ function initContactForm() {
     const subject = encodeURIComponent(`Pesan portfolio dari ${name}`);
     const body = encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`);
     status.textContent = "Aplikasi email akan dibuka. Silakan periksa dan kirim pesan dari aplikasi email Anda.";
-    window.location.href = `mailto:solaniii2207@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:laniisa2207@gmail.com?subject=${subject}&body=${body}`;
   });
 }
 
